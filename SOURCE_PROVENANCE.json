@@ -1,0 +1,126 @@
+{
+  "third_party/tree/LICENSE": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/LICENSE",
+    "sha256": "a724c1611efb32acf4109085853d4533dfa89eae16e4db34358463a315e7f2c1"
+  },
+  "third_party/tree/callbacks/__init__.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/callbacks/__init__.py",
+    "sha256": "bbe2a19c99e4b69b3fb6ef3f2ca31acd1da66b4b03f53c28766a8c98b1cd05fb"
+  },
+  "third_party/tree/callbacks/ensemble.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/callbacks/ensemble.py",
+    "sha256": "972198aa5235932cfe0db7050084184a84e32b2db47f117da4d0e741617f834b"
+  },
+  "third_party/tree/callbacks/eval.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/callbacks/eval.py",
+    "sha256": "3f8692c8395a91ee842e5dee98215ec79076453522aba38dee32b8f0f943069b"
+  },
+  "third_party/tree/config.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/config.py",
+    "sha256": "2638d3b65be25a7d9582a9d0088b5cd31b9d664a948ab39bba2b35be2ca50e8d"
+  },
+  "third_party/tree/layers/__init__.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/__init__.py",
+    "sha256": "eadb069ed3e318757159d16e936ab7ff69984100221cbe6a2a220823d71189a0"
+  },
+  "third_party/tree/layers/attentionFusion.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/attentionFusion.py",
+    "sha256": "9c28635a5e727df337b313b05dabebeb4c10f6767e0c72f36120cafac392a6db"
+  },
+  "third_party/tree/layers/centralityEncoding.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/centralityEncoding.py",
+    "sha256": "02b799f7dd4e82ff41939af8e2c7edf60fa833ff613d979a0539b5ddf8bc36b4"
+  },
+  "third_party/tree/layers/graphormerEncoder.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/graphormerEncoder.py",
+    "sha256": "782b37565810ba38f6e19b5eb8922d7d3df4ed88fd34a595f5dd55f2853c3bc8"
+  },
+  "third_party/tree/layers/multiHeadAttention.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/multiHeadAttention.py",
+    "sha256": "0cb4580d2d2ce691bc63862852a4ffda1e226f5d5fe1bdc1e3ce6f52f1998cf6"
+  },
+  "third_party/tree/layers/spatialEncoding.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/layers/spatialEncoding.py",
+    "sha256": "a4077570d965cfe3700e325b865e926181064ee481dd9b16f397427131c53241"
+  },
+  "third_party/tree/losses/__init__.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/losses/__init__.py",
+    "sha256": "0ce2bfd9804a680d3e977c52672723d9476f151a9b163e44fa3924092fec1c4c"
+  },
+  "third_party/tree/losses/weightedBinaryCrossEntropy.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/losses/weightedBinaryCrossEntropy.py",
+    "sha256": "5d7b888f2db3fc76563989d52306b03802099ff39c7c7ad439a29934f2ad7041"
+  },
+  "third_party/tree/main.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/main.py",
+    "sha256": "7b898a9b86fd7dbac82abef66d1443a21694574e9bc694545899ac67cc213d39"
+  },
+  "third_party/tree/models/__init__.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/models/__init__.py",
+    "sha256": "58e4c2c0e59c0485b79e14156605087a31c682cc556f92c10555e2590e449e0e"
+  },
+  "third_party/tree/models/base_model.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/models/base_model.py",
+    "sha256": "9dd4e75a59056dc0092febf64e0cde4043399ea81cd5a21c259df4951a8f837c"
+  },
+  "third_party/tree/models/interpre_tree.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/models/interpre_tree.py",
+    "sha256": "2725d861db03df14c46fc37161287952a6079b9b3676b7317902721e056b7e86"
+  },
+  "third_party/tree/models/tree.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/models/tree.py",
+    "sha256": "8da57066d6841d81653915082c9f57d1358b9332d03bc88cce617dfdfcdd4a34"
+  },
+  "third_party/tree/run.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/run.py",
+    "sha256": "11bcc3bf8b4e66f9dc539d45c9697a0412923fc272d4c06ac9a5c4134336cced"
+  },
+  "third_party/tree/utils/__init__.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/utils/__init__.py",
+    "sha256": "8e1b149eeff0caa63135cebb9de67f63b5e08b184e4532c9923223f61157890a"
+  },
+  "third_party/tree/utils/data_loader.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/utils/data_loader.py",
+    "sha256": "5e235bf7bc56afb5241d4ec814b94285b2a16c5edd270e7a284912e5a2ba3550"
+  },
+  "third_party/tree/utils/io.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/utils/io.py",
+    "sha256": "ca65820e2acfe11bdedee64bcb3b7d3d171bb18d10f6b55e36bfeaea7f7dd574"
+  },
+  "third_party/tree/utils/node2vec.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/utils/node2vec.py",
+    "sha256": "798a10cada27e19afad47c62dd1f299ab344f959c1de72c7c06fdd1f974b9414"
+  },
+  "third_party/tree/utils/walker.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/author/utils/walker.py",
+    "sha256": "bea0a34372e958d0cb55afd6fc8a245e8fadc1faf59b27d7206909232e972e4f"
+  },
+  "src/pm16_premax_fusion15_candidate.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/flagship/pm16_premax_fusion15_candidate.py",
+    "sha256": "f04f3e5c473b31a4cf153a62934a3afb937fb4603a56edb356061e20c382953f"
+  },
+  "src/pm16_sage_refine5_candidate.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/flagship/pm16_sage_refine5_candidate.py",
+    "sha256": "2ad2baf974e930023bca56232a159d225ff14b6e79f9a351d949e60d67cd9629"
+  },
+  "src/pm16_max_depth_candidate.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/native-scripts/pm16_max_depth_candidate.py",
+    "sha256": "45451e824d441eea259ffbf07fa0bf8221425c4ecfac0658123de6d6847e523b"
+  },
+  "src/build_joint_author_tree.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/native-scripts/build_joint_author_tree.py",
+    "sha256": "6022821dd51a714def3a469a8b35678a0b06b66bb03268494e6111c1a786f9a5"
+  },
+  "src/joint_author_tree_heads.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/native-scripts/joint_author_tree_heads.py",
+    "sha256": "84b7a3caf98b288f97b9a70ac7e58cd54945be75ad4d9c9075fa937355feb8b8"
+  },
+  "src/author_validation_capture.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/native-scripts/author_validation_capture.py",
+    "sha256": "3597067880c60426dca2d5109af0de34efa75d517faa610b84bce640f50eae9a"
+  },
+  "src/author_network_protocol.py": {
+    "source": "project-003-MosaicOmicsTREE/artifacts/TREE-TR1-FOLLOWUP-20261119/reproducibility-v2/code/native-scripts/author_network_protocol.py",
+    "sha256": "9b4e0c950abb60195e31223820f2344adcf5ef10f24b08f2f0628e6c98db2012"
+  }
+}
